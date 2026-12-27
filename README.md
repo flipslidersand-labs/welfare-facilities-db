@@ -13,6 +13,17 @@ Ingests CSV data from government public datasets (WAM NET, Care Service Informat
 
 社会福祉法人・介護事業者を対象に、法人単位の売上・財務状況と施設単位の規模・定員などを年ごとに可視化するシステム。政府系公開データ（WAM NET、介護サービス情報公表、障害福祉情報公表）から CSV を取り込みます。
 
+## Status / 現状
+
+- Updated / 更新日: 2026-12-27
+- Stage / 段階: Last commit 2026-11-23; deployment state not verified (#9 open) / 最後のコミットは 2026-11-23。配備の状態は未確認(#9 が open)
+- Next / 次にやること: Fix the CSV import failures found by code reading, then decide on deployment / コードを読んで見つけた CSV 取込みの不具合を直し、配備をどうするか決める
+
+## Analysis / 分析
+
+- [Analysis](docs/analysis.md) (Japanese): guidelines for changes, assessment, and improvements / 改修の指針・観点別の評価・改善点
+- [Metrics](docs/metrics.csv): weekly commits, pull requests, and issues / 週ごとのコミット・PR・Issue など
+
 ## Overview / 概要
 
 - **Corporation Master / 法人マスタ**: Annual basic information for social welfare corporations / 社会福祉法人の基本情報を年次で管理
