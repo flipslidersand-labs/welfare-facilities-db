@@ -1,0 +1,23 @@
+# betterleaks が作り物の値として無視する値の fingerprint(SHA-256)。ローカルのコンテナ・CI のサービス・例の値だけを書く。
+# generic-password ENVIRONMENT.md:39
+fee39c23856e3d9dd500861a30903548b8878994291b2fef7fff2f53b3073c0c
+# generic-password ENVIRONMENT.md:48
+fee39c23856e3d9dd500861a30903548b8878994291b2fef7fff2f53b3073c0c
+# generic-password ENVIRONMENT.md:164
+fee39c23856e3d9dd500861a30903548b8878994291b2fef7fff2f53b3073c0c
+# generic-password ENVIRONMENT.md:167
+8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918
+# generic-password ENVIRONMENT.md:181
+ba230eb5f5d3cca32e0ef26ed2dc0da5af07ba429d1e824902169fc56fb02e6c
+# generic-password SETUP.md:89
+fee39c23856e3d9dd500861a30903548b8878994291b2fef7fff2f53b3073c0c
+# generic-password SETUP.md:92
+8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918
+# generic-password .env.example:3
+057ba03d6c44104863dc7361fe4578965d1887360f90a0895882e58a6248fc86
+# generic-password docs/looker_studio_setup.md:18
+fee39c23856e3d9dd500861a30903548b8878994291b2fef7fff2f53b3073c0c
+# generic-password backend/.env.example:23
+fee39c23856e3d9dd500861a30903548b8878994291b2fef7fff2f53b3073c0c
+# generic-password backend/.env.example:26
+8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918
