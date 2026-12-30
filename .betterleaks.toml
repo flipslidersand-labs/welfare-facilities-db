@@ -1,0 +1,11 @@
+# .gitleaks.toml の例外を betterleaks v2 の filter に移した(betterleaks は [[allowlists]] を読めない)。
+# fs の走査ではトップのファイルの path が ./ で始まるので、path の正規表現は (\./)? を許す。
+
+# docs/TESTING.md の curl 例にある your-... 形式のプレースホルダAPIキー(実鍵ではない)
+filter = '''
+finding.rule_id == "curl-auth-header"
+&& matchesAny(attributes["path"], [`^(\./)?docs/TESTING\.md$`])
+'''
+
+[extend]
+useDefault = true
